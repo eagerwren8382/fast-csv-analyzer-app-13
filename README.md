@@ -1,2 +1,9 @@
-# fast-csv-analyzer-app-13
-A simple csv analyzer project
+# Csv Analyzer
+
+A simple csv analyzer project.
+\n
+## Getting Started
+
+```bash
+python app.py
+```
